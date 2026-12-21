@@ -78,7 +78,7 @@ final class NextrasOrmEventsExtension extends CompilerExtension
 	/**
 	 * Load entity mapping
 	 *
-	 * @return string[]
+	 * @return array<string, class-string>
 	 */
 	private function loadEntityMapping(): array
 	{
@@ -113,7 +113,7 @@ final class NextrasOrmEventsExtension extends CompilerExtension
 	}
 
 	/**
-	 * @param string[] $mapping
+	 * @param array<string, class-string> $mapping
 	 */
 	private function loadListeners(array $mapping): void
 	{
@@ -153,6 +153,7 @@ final class NextrasOrmEventsExtension extends CompilerExtension
 
 	/**
 	 * @param string[] $events
+	 * @param class-string $repository
 	 * @param class-string $listener
 	 */
 	private function loadListenerByAnnotation(array $events, string $repository, string $listener): void
